@@ -7,7 +7,7 @@
 Summary:       List of binary file extensions
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       1.7.0
-Release:       1%{?dist}
+Release:       2%{?dist}
 License:       MIT
 URL:           https://github.com/sindresorhus/binary-extensions
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -38,6 +38,9 @@ cp -pr binary-extensions.json package.json %{buildroot}%{nodejs_sitelib}/%{npm_n
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.7.0-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Mon Oct 31 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.7.0-1
 - Updated with script
 
